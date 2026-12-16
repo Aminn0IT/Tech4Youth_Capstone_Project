@@ -50,8 +50,8 @@ A retail organisation wants to evaluate its sales performance across products, r
 - Provide evidence-based business recommendations.
 
 ### Dataset
-- **File:** `[dataset file name]`
-- **Source:** `[source of the dataset]`
+- **File:** `[retail_sales_raw.csv]`
+- **Source:** `[Kaggle]`
 - **Key variables:** Order ID, Order Date, Customer ID, Product ID, Region, City, Units Sold, Unit Price, Discount, Revenue, Cost, Profit, Customer Satisfaction, Channel.
 
 ### Methodology
@@ -65,14 +65,27 @@ A retail organisation wants to evaluate its sales performance across products, r
 
 ### Key Findings
 
-1. **Financial health:** Total revenue was \$574,897.35, with a profit margin of 44.65% (total profit: \$256,677.07).
-2. **Regional drivers:** The South (\$181.1k) and North (\$168.6k) are the main revenue drivers, clearly ahead of the West (\$118.5k) and East (\$106.7k).
-3. **Channel performance:** Online is the largest channel at 49.0% of transactions and revenue, followed by In-Store at 42.9%. Wholesale contributes 8.2%.
-4. **Product champions:** Product 2005 (\$17.4k profit) and Product 2002 (\$17.1k profit) are the top profit generators.
-5. **Customer experience warning:** Average customer satisfaction is 2.96 / 5.0, which is well below target and signals a high risk of customer churn.
+1. Financial Health: Total revenue generated is $574,897.35, with a healthy profit margin of 44.65% (total profit: $256,677.07).
+
+2. Regional Drivers: The South ($181.1k) and North ($168.6k) regions are our primary revenue drivers, significantly outperforming the West ($118.5k) and East ($106.7k) regions.
+
+3. Channel Performance: The Online channel commands the largest share of transactions and revenue (49.0%), closely followed by In-Store sales (42.9%). Wholesale makes up only a small fraction of the overall business (8.2%).
+
+4. Product Champions: Product 2005 ($17.4k profit) and Product 2002 ($17.1k profit) are the highest profit generators across all segments.
 
 ### Business Recommendations
-`[Add your five recommendations here]`
+2. Scale Up Marketing and Inventory for 'Product 2005' and 'Product 2002'
+Finding: These two products represent our highest overall profit contributions.
+Action: Increase advertising spend on search and social channels targeting these specific SKUs. Bundle them with slow-moving products to increase average order values (AOV) and clear stagnant inventory.
+3. Optimize In-Store Operations in the East and West Regions
+Finding: The East and West regions lag behind South and North by over 35% in revenue generation.
+Action: Audit physical in-store placements and regional marketing execution in East and West cities. Run local geo-targeted advertising campaigns (e.g., in Philadelphia, Baltimore, and Seattle) to boost traffic to physical retail branches.
+4. Restructure Wholesale Channel Pricing and Partnerships
+Finding: Wholesale contributes only 8.2% of the sales volume and revenue.
+Action: Offer tiered volume discounts (e.g., progressive pricing structures for orders > 50 units) to incentivize wholesale partners. Target corporate accounts and B2B distributors with dedicated account executives to boost wholesale volume.
+5. Restructure Customer Service and Feedback Loops
+Finding: Over 4.4% of customer satisfaction records were missing, and the rest indicate a poor average score of 2.96.
+Action: Establish a dedicated customer service ticketing system to ensure no client issues go unresolved. Set an operational target of resolving customer complaints within 24 hours to directly improve the overall customer experience rating.
 
 ### Deliverables
 - Cleaned and documented dataset
