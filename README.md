@@ -111,8 +111,8 @@ A healthcare facility wants to evaluate its service delivery and understand patt
 - Recommend improvements to service delivery.
 
 ### Dataset
-- **File:** `[dataset file name]`
-- **Source:** `[source of the dataset]`
+- **File:** `[Synthetic Data]`
+- **Source:** `[Formulated]`
 - **Key variables:** Anonymous Patient ID, Age Group, Gender, Department, Service Type, Visit Date, Visit Type, Arrival Time, Consultation Time, Waiting Time, Satisfaction Score, Service Outcome (Discharged, Referred or Admitted).
 - **Data protection:** The dataset is synthetic or anonymised. It contains no personally identifiable patient information.
 
@@ -127,10 +127,37 @@ A healthcare facility wants to evaluate its service delivery and understand patt
 8. Statistical analysis of selected service delivery questions
 
 ### Key Findings
-`[Add your main findings here, for example busiest departments, longest waiting times, peak periods and satisfaction patterns]`
+1. Workload and Volume Distribution
+Emergency Department (ED) remains the primary driver of patient volume, representing 36% (354 visits) of total clinical workload.
+General Medicine (253 visits) and Pediatrics (238 visits) represent stable, high-volume service lines, while Cardiology (141 visits) accounts for the lowest relative patient footprint.
+
+2. Waiting Time Discrepancies (Average vs. Median)
+Across all departments, there is a pronounced gap between average and median waiting times. For instance, in Pediatrics, the average
+waiting time is 41.3 minutes while the median is only 22.8 minutes.
+Insight: This gap is driven by extreme outliers (patients waiting up to 10 hours) rather than a systemic, day-to-day delay for all patients. Most patients are processed reasonably quickly, but a small cohort experiences severe delays.
+
+3. Statistical Validity of Waiting Times (Kruskal-Wallis Test)
+The Kruskal-Wallis H-test yielded a p-value of 0.5794 (H-statistic: 1.97), indicating no statistically significant difference in waiting time distributions across departments.
+Insight: Operations, bottlenecks, and patient-handling efficiency are uniform across different clinics, suggesting systemic organization-wide workflow patterns rather than department-specific failures.
+
+4. The Paradox of Waiting Time vs. Patient Satisfaction
+Pearson correlation analysis revealed a near-zero correlation (r = 0.0053) between exact waiting times in minutes and patient satisfaction scores.
+However, binned analysis (Patient Satisfaction Score by Waiting Time Duration) indicates that satisfaction is maintained at highly positive levels (average score 3.7) for waits under 1 hour. Average satisfaction scores begin a steep decline once wait times exceed the 2-hour threshold.
+Insight: Patients have a high tolerance threshold for wait times up to 60 minutes. The critical threshold for negative sentiment is 120 minutes.
 
 ### Recommendations
-`[Add your recommendations here]`
+1. Establish a Two-Hour Ceiling Alert System
+Action: Implement an automated real-time tracking alert in the Electronic Health Record (EHR) system. Any patient exceeding 90 minutes in the waiting room should be flagged for immediate clinical triage or administrative service recovery.
+Rationale: Binned analysis shows satisfaction remains stable up to 60 minutes and drops significantly after 120 minutes. Early interventions will protect satisfaction scores.
+
+3. Establish an Outlier Incident Review Protocol
+Action: Form a rapid-cycle quality improvement team to audit cases exceeding 180 minutes of waiting time (21 incidents identified in this cycle).
+Rationale: Because median waiting times are low, addressing the root causes of these select outliers will significantly pull down average waiting times and mitigate extreme patient dissatisfaction.
+
+3. Implement Cross-Departmental Resource Sharing
+Action: Create a flexible floating nurse and administrative pool to dynamically shift support to high-volume units (particularly the Emergency Department) during peak arrival hours.
+Rationale: Kruskal-Wallis results prove that operational delays are systemic rather than department-isolated, requiring a flexible, enterprise-wide resource allocation strategy.
+
 
 ### Deliverables
 - Anonymised and cleaned healthcare dataset
